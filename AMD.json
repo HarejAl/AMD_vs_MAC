@@ -1,0 +1,24 @@
+{
+    "AMD": {
+        "os": "Windows",
+        "cores": 32,
+        "timestamp": 1781334789.6306565,
+        "tests": {
+            "Calcolo Numeri Primi": {
+                "tempo_sec": 40.56830978393555,
+                "cpu_media": 68.9,
+                "cpu_max": 100.0
+            },
+            "Ordinamento Vettori": {
+                "tempo_sec": 32.06780433654785,
+                "cpu_media": 64.1,
+                "cpu_max": 100.0
+            },
+            "Matematica Mandelbrot": {
+                "tempo_sec": 11.870122194290161,
+                "cpu_media": 60.9,
+                "cpu_max": 100.0
+            }
+        }
+    }
+}
